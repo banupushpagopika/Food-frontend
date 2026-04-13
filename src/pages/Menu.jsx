@@ -4,8 +4,8 @@ import { useAppContext } from '../context/AppContext';
 const INITIAL_FOODS = [
   { id: 1, name: "Neon Classic Burger", price: 12.99, image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80" },
   { id: 2, name: "Cyberpunk Pizza", price: 18.50, image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" },
-  { id: 3, name: "Galactic Fries", price: 5.99, image: "/images/galactic_fries.png" },
-  { id: 4, name: "Quantum Shake", price: 7.50, image: "/images/quantum_shake.png" },
+  { id: 3, name: "Galactic Fries", price: 5.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREiSJpo8I_9DZCjKE7Ujg_77-pZp13NAoIrw&s" },
+  { id: 4, name: " Veg Momos", price: 7.50, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFf_jUOHz-BqpI03ayJjbzXg6JlIHKpXUEiQ&s" },
 ];
 
 const Menu = () => {
