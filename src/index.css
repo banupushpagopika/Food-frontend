@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer utilities {
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+}
+
+body {
+  @apply bg-gradient-to-br from-black via-purple-950 to-blue-950 min-h-screen text-white font-sans m-0 p-0;
+}
